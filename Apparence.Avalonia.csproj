@@ -1,0 +1,16 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net10.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <GenerateDependencyFile>true</GenerateDependencyFile>
+  </PropertyGroup>
+  <ItemGroup>
+    <PackageReference Include="Avalonia.Desktop" Version="12.2.0" />
+    <PackageReference Include="Avalonia.Headless" Version="12.2.0" />
+    <PackageReference Include="Avalonia.Themes.Fluent2" Version="12.2.0" />
+    <ProjectReference Include="../../Src/Dll/GalacticShrine.Apparence.Avalonia/GalacticShrine.Apparence.Avalonia.csproj" />
+    <None Include="../../Src/Dll/GalacticShrine.Apparence.WinForms/Themes/Sombre.GsP;../../Src/Dll/GalacticShrine.Apparence.WinForms/Themes/Lumineux.GsP"
+          Link="Themes/%(Filename)%(Extension)" CopyToOutputDirectory="PreserveNewest" />
+  </ItemGroup>
+</Project>
