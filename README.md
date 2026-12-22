@@ -12,7 +12,7 @@ Repository: `GSEVS-Demo-Apparence-Avalonia`
 
 Demonstrates GSEVS themes and window controls in Avalonia, including title-bar buttons and resizing.
 
-**Status:** Demonstration, not for production. Source has not been published.
+**Status:** Demonstration, not for production.
 
 **Project credit:** ⋞Galactic-Shrine⋟.
 

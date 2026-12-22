@@ -12,7 +12,7 @@ Dépôt : `GSEVS-Demo-Apparence-Avalonia`
 
 Présente les thèmes et commandes de fenêtre GSEVS dans Avalonia, notamment les boutons de titre et le redimensionnement.
 
-**Statut :** Démonstration, non destinée à la production. Sources non publiées.
+**Statut :** Démonstration, non destinée à la production.
 
 **Crédit du projet :** ⋞Galactic-Shrine⋟.
 
